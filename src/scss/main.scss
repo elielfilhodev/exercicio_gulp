@@ -1,0 +1,12 @@
+$primary: #1e90ff;
+
+body {
+    font-family: Arial, sans-serif;
+}
+
+.button {
+    background: $primary;
+    color: #fff;
+    padding: 10px 16px;
+    border-radius: 6px;
+}

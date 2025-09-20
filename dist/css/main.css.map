@@ -1,0 +1,1 @@
+{"version":3,"sourceRoot":"","sources":["main.scss"],"names":[],"mappings":"AAEA;EACI;;;AAGJ;EACI,YAPM;EAQN;EACA;EACA","sourcesContent":["$primary: #1e90ff;\r\n\r\nbody {\r\n    font-family: Arial, sans-serif;\r\n}\r\n\r\n.button {\r\n    background: $primary;\r\n    color: #fff;\r\n    padding: 10px 16px;\r\n    border-radius: 6px;\r\n}"],"file":"main.css"}
